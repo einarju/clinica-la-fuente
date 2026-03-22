@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clínica la Fuente | Medicina y Cirugía · Barcelona</title>
+  <meta name="description" content="Clínica la Fuente — Centro médico especializado en cirugía ortopédica y traumatología en la Rambla de Catalunya, Barcelona." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- OVERLAY (sibling of navbar — avoids backdrop-filter containment bug) -->
+  <div class="nav-overlay" id="nav-overlay"></div>
+
+  <!-- MOBILE NAV PANEL (sibling of navbar — avoids backdrop-filter containment bug) -->
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <button class="mobile-nav-close" id="mobile-nav-close" aria-label="Cerrar menú">✕</button>
+    <ul>
+      <li><a href="#sobre">La Clínica</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#equipo">¿Por qué nosotros?</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a href="tel:932157946" class="mobile-nav-cta">📞 932 157 946</a>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar" aria-label="Navegación principal">
+    <div class="nav-inner">
+      <a href="#hero" class="logo">Clínica <span>la Fuente</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#sobre">La Clínica</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#equipo">¿Por qué nosotros?</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <a href="tel:932157946" class="nav-cta">932 157 946</a>
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════
+       HERO — animated gradient background
+  ══════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-tag">Rambla de Catalunya, 87 · Barcelona</span>
+      <h1>Medicina y Cirugía<br /><em>con vocación humana</em></h1>
+      <p>En Clínica la Fuente combinamos la experiencia clínica con un trato cercano y personalizado. Cuidamos tu salud en el corazón de Barcelona desde hace más de 30 años.</p>
+      <div class="hero-actions">
+        <a href="#contacto" class="btn-primary">Pedir Cita</a>
+        <a href="#servicios" class="btn-outline">Nuestros Servicios</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint"><span></span></div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       SOBRE NOSOTROS
+  ══════════════════════════════════════════ -->
+  <section class="about" id="sobre">
+    <div class="container about-grid">
+
+      <div class="about-image-wrap">
+        <img src="images/clinic.jpg" alt="Clínica la Fuente — interior" />
+        <div class="about-badge">
+          <span class="badge-num">+30</span>
+          <span class="badge-lbl">Años de experiencia</span>
+        </div>
+      </div>
+
+      <div class="about-text">
+        <span class="section-tag">Sobre la Clínica</span>
+        <h2>Clínica la Fuente</h2>
+        <p class="lead">Centro médico de referencia en cirugía ortopédica y traumatología, ubicado en la emblemática Rambla de Catalunya de Barcelona.</p>
+        <p>Con más de tres décadas de trayectoria, Clínica la Fuente ha acompañado a miles de pacientes en el cuidado de su salud musculoesquelética. Nuestro equipo de especialistas combina la más avanzada tecnología diagnóstica con un enfoque humano y cercano.</p>
+        <p>Ofrecemos atención médica integral desde la primera consulta hasta la recuperación completa, siempre bajo rigurosos protocolos de calidad y seguridad.</p>
+        <ul class="about-list">
+          <li>Equipo médico especializado y acreditado</li>
+          <li>Tecnología diagnóstica de vanguardia</li>
+          <li>Atención personalizada y confidencial</li>
+          <li>Instalaciones accesibles en el centro de Barcelona</li>
+          <li>Cita previa con mínima espera</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       SERVICIOS
+  ══════════════════════════════════════════ -->
+  <section class="services" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Especialidades</span>
+        <h2>Nuestros Servicios</h2>
+        <p>Atención médica integral en un entorno de confianza y excelencia clínica</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="service-icon">🦴</div>
+          <h3>Cirugía Ortopédica</h3>
+          <p>Diagnóstico y tratamiento quirúrgico de lesiones del aparato locomotor: rodilla, cadera, hombro, tobillo y columna vertebral.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🚑</div>
+          <h3>Traumatología</h3>
+          <p>Atención especializada en fracturas, esguinces, luxaciones y patologías musculoesqueléticas agudas y crónicas.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🩺</div>
+          <h3>Medicina General</h3>
+          <p>Consultas generales, revisiones periódicas, prevención y seguimiento de enfermedades crónicas con atención integral.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🔬</div>
+          <h3>Diagnóstico por Imagen</h3>
+          <p>Radiología convencional y digital, ecografía musculoesquelética y estudios especializados de alta resolución.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">💪</div>
+          <h3>Rehabilitación</h3>
+          <p>Fisioterapia y rehabilitación post-operatoria, recuperación funcional y tratamiento del dolor musculoesquelético.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">⚕️</div>
+          <h3>Medicina Preventiva</h3>
+          <p>Chequeos periódicos, valoración de riesgo y programas de salud personalizados para cada etapa de la vida.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       POR QUÉ NOSOTROS
+  ══════════════════════════════════════════ -->
+  <section class="why-us" id="equipo">
+    <div class="container why-grid">
+
+      <div class="why-text">
+        <span class="section-tag">¿Por qué elegirnos?</span>
+        <h2>Medicina con excelencia y calidad humana</h2>
+        <p>En Clínica la Fuente, cada paciente es único. Nuestros especialistas dedican el tiempo necesario para escuchar, diagnosticar con precisión y ofrecer el tratamiento más adecuado.</p>
+
+        <div class="why-features">
+          <div class="why-feature">
+            <div class="why-icon">✓</div>
+            <div>
+              <h4>Especialistas acreditados</h4>
+              <p>Médicos con formación en los mejores centros nacionales e internacionales, con años de experiencia en sus especialidades.</p>
+            </div>
+          </div>
+          <div class="why-feature">
+            <div class="why-icon">✓</div>
+            <div>
+              <h4>Tecnología de última generación</h4>
+              <p>Equipos diagnósticos y quirúrgicos a la vanguardia de la medicina moderna para obtener los mejores resultados.</p>
+            </div>
+          </div>
+          <div class="why-feature">
+            <div class="why-icon">✓</div>
+            <div>
+              <h4>Seguimiento continuo</h4>
+              <p>Acompañamos al paciente durante todo el proceso, desde la primera consulta hasta la recuperación completa.</p>
+            </div>
+          </div>
+          <div class="why-feature">
+            <div class="why-icon">✓</div>
+            <div>
+              <h4>Ubicación privilegiada</h4>
+              <p>En la Rambla de Catalunya, con excelente conectividad en metro y autobús en pleno corazón de Barcelona.</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="#contacto" class="btn-primary-dark">Solicitar Información</a>
+      </div>
+
+      <div class="why-stats">
+        <div class="stat-card">
+          <span class="stat-num">+30</span>
+          <span class="stat-lbl">Años de experiencia</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">+5.000</span>
+          <span class="stat-lbl">Pacientes atendidos</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">6+</span>
+          <span class="stat-lbl">Especialidades médicas</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">1</span>
+          <span class="stat-lbl">Objetivo: tu bienestar</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       CONTACTO + MAPA
+  ══════════════════════════════════════════ -->
+  <section class="contact" id="contacto">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contacto</span>
+        <h2>Visítanos o Escríbenos</h2>
+        <p>Estamos en el corazón de Barcelona, a tu disposición de lunes a sábado</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4>Dirección</h4>
+              <p>Rambla de Catalunya, 87<br />08008 Barcelona</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <h4>Teléfono</h4>
+              <p><a href="tel:932157946">932 157 946</a></p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <h4>Horario</h4>
+              <p>Lunes – Viernes: 9:00 – 20:00<br />Sábados: 9:00 – 14:00</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">🚇</div>
+            <div>
+              <h4>Cómo llegar</h4>
+              <p>Metro: Passeig de Gràcia (L2, L3, L4)<br />Bus: Líneas 7, 16, 17, 22, 24</p>
+            </div>
+          </div>
+
+          <a href="tel:932157946" class="btn-primary contact-cta">Llamar ahora</a>
+
+        </div>
+
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2993.1!2d2.1590!3d41.3925!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4a29243e1eb67%3A0x40feb9a9e493e8c4!2sCl%C3%ADnica+la+Fuente!5e0!3m2!1ses!2ses!4v1711000000000!5m2!1ses!2ses"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Clínica la Fuente — mapa de ubicación">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">Clínica <em>la Fuente</em></span>
+        <p>Centro médico especializado en Barcelona.<br />Tu salud, nuestra prioridad.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="#servicios">Cirugía Ortopédica</a></li>
+          <li><a href="#servicios">Traumatología</a></li>
+          <li><a href="#servicios">Medicina General</a></li>
+          <li><a href="#servicios">Rehabilitación</a></li>
+          <li><a href="#servicios">Diagnóstico por Imagen</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contacto</h4>
+        <p>Rambla de Catalunya, 87<br />08008 Barcelona</p>
+        <p><a href="tel:932157946">932 157 946</a></p>
+        <p>Lun–Vie: 9:00–20:00<br />Sáb: 9:00–14:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Clínica la Fuente · Barcelona · Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
